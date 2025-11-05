@@ -1,0 +1,30 @@
+body{
+    margin: 0%;
+    padding: 0%;
+}
+a{
+    text-decoration: none;
+    color: aliceblue;
+}
+.box{
+    background-color: rgb(red, green, rgb(5, 95, 140));
+    padding: 20px;
+    margin: 3px;
+    border-radius: 4px;
+}
+.title{
+    margin-top: 0;
+    color: black;
+}
+.btn{
+    padding: 10px;
+    background-color: antiquewhite;
+    color: white;
+    border-color: 4px;
+    margin-top: 10px;
+    display: inline-block;
+    transition: backgroud 0.3s;
+}
+.btn:hover{
+    background-color: green;
+}
